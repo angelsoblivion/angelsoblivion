@@ -8,4 +8,4 @@ look at my this                       (art by @ seiiitin on twt, thank u for dra
 <img width="2000" height="2000" alt="image" src="https://github.com/user-attachments/assets/68d3d047-acee-465c-b182-c6c1579700bd" />
 
 
-also dni everyone i hate all of you people you all piss me of dont come near me dont touch me dont talk to me i hate all of you
+also dni everyone i hate all of you people you all piss me of dont come near me dont touch me dont talk to me i hate all of you omg i fucking hate people 😂😂shhhhh🤫🤫🤫🤫🤫🤫🤫
